@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\example.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|solutionrelative:example.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|solutionrelative:main.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\Run-time-stats-utils.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|solutionrelative:Run-time-stats-utils.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|solutionrelative:basic_io.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C686325E-3261-42F7-AEB1-DDE5280E1CEB}|WIN32.vcxproj|solutionrelative:basic_io.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Run-time-stats-utils.c",
+              "DocumentMoniker": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\Run-time-stats-utils.c",
+              "RelativeDocumentMoniker": "Run-time-stats-utils.c",
+              "ToolTip": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\Run-time-stats-utils.c",
+              "RelativeToolTip": "Run-time-stats-utils.c",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAiwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-26T11:42:45.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "main.c",
+              "DocumentMoniker": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\main.c",
+              "RelativeDocumentMoniker": "main.c",
+              "ToolTip": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\main.c",
+              "RelativeToolTip": "main.c",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAA0AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-26T11:42:40.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "example.c",
+              "DocumentMoniker": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\example.c",
+              "RelativeDocumentMoniker": "example.c",
+              "ToolTip": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\example.c",
+              "RelativeToolTip": "example.c",
+              "ViewState": "AgIAACcAAAAAAAAAAAAiwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-26T11:42:30.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "basic_io.c",
+              "DocumentMoniker": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.c",
+              "RelativeDocumentMoniker": "basic_io.c",
+              "ToolTip": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.c",
+              "RelativeToolTip": "basic_io.c",
+              "ViewState": "AgIAACkAAAAAAAAAAAAiwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-03-26T11:42:29.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "basic_io.h",
+              "DocumentMoniker": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.h",
+              "RelativeDocumentMoniker": "basic_io.h",
+              "ToolTip": "C:\\Users\\leomr\\Downloads\\FreeRTOS_PUCPR\\FreeRTOS\\Demo\\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\\basic_io.h",
+              "RelativeToolTip": "basic_io.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-26T11:42:25.208Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

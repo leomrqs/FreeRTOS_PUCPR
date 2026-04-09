@@ -1,0 +1,17 @@
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcBase.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\trcBase.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcHardwarePort.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\trcHardwarePort.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcKernel.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\trcKernel.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcKernelPort.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\trcKernelPort.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcUser.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\trcUser.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\croutine.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\croutine.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\event_groups.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\event_groups.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\portable\MemMang\heap_5.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\heap_5.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\timers.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\timers.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\basic_io.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\basic_io.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\example.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\main.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\main.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\list.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\list.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\portable\MSVC-MingW\port.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\port.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\queue.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\queue.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\tasks.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\tasks.obj
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Run-time-stats-utils.c;C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\Run-time-stats-utils.obj

@@ -1,0 +1,1 @@
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\Exemplo_04.exe

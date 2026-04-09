@@ -1,0 +1,25 @@
+﻿cl : linha de comando  warning D9035: opção 'Gm' foi preterida e será removida em uma versão futura
+  Run-time-stats-utils.c
+  tasks.c
+  queue.c
+  port.c
+  list.c
+  main.c
+  example.c
+  basic_io.c
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_01 - Hello World\example.c(15,19): warning C4100: 'pvParameters': parâmetro formal não referenciado
+  timers.c
+  heap_5.c
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Source\portable\MemMang\heap_5.c(344,6): warning C4146: operador menos unário aplicado a tipo unsigned, resultado permanece unsigned
+  event_groups.c
+  croutine.c
+  trcUser.c
+  trcKernelPort.c
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS-Plus\Source\FreeRTOS-Plus-Trace\trcKernelPort.c(121,68): warning C4305: '=': truncamento de 'int' para 'objectHandleType'
+  trcKernel.c
+  trcHardwarePort.c
+  trcBase.c
+  Gerando Código...
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_01 - Hello World\example.c(30,1): warning C4702: código inacessível
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_01 - Hello World\example.c(42,1): warning C4702: código inacessível
+  WIN32.vcxproj -> C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_01 - Hello World\Debug\Exemplo_01.exe

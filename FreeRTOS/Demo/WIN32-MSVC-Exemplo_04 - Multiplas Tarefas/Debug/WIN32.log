@@ -1,0 +1,8 @@
+﻿cl : linha de comando  warning D9035: opção 'Gm' foi preterida e será removida em uma versão futura
+  example.c
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c(98,8): warning C4244: 'função': conversão de 'time_t' para 'unsigned int', possível perda de dados
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c(90,1): warning C4702: código inacessível
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c(66,1): warning C4702: código inacessível
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c(108,1): warning C4702: código inacessível
+C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\example.c(43,1): warning C4702: código inacessível
+  WIN32.vcxproj -> C:\Users\leomr\Downloads\FreeRTOS_PUCPR\FreeRTOS\Demo\WIN32-MSVC-Exemplo_04 - Multiplas Tarefas\Debug\Exemplo_04.exe
